@@ -1,0 +1,485 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 636
+PlayResY: 478
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,31,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.19,0:00:04.47,Default,,0,0,0,,HI! MY NAME\NIS EMILY ELIZABETH,
+Dialogue: 0,0:00:04.46,0:00:08.05,Default,,0,0,0,,AND THIS IS CLIFFORD,\NMY BIG RED DOG.
+Dialogue: 0,0:00:08.05,0:00:11.26,Default,,0,0,0,,♪ CLIFFORD NEEDED EMILY ♪
+Dialogue: 0,0:00:11.26,0:00:14.88,Default,,0,0,0,,♪ SO SHE CHOSE HIM\NFOR HER OWN ♪
+Dialogue: 0,0:00:14.88,0:00:18.67,Default,,0,0,0,,♪ AND HER LOVE MADE CLIFFORD\NGROW SO BIG ♪
+Dialogue: 0,0:00:18.67,0:00:22.22,Default,,0,0,0,,♪ THAT THE HOWARDS\NHAD TO LEAVE THEIR HOME ♪
+Dialogue: 0,0:00:22.22,0:00:25.74,Default,,0,0,0,,♪ CLIFFORD'S THE BEST FRIEND\NANYONE COULD KNOW ♪
+Dialogue: 0,0:00:25.74,0:00:27.91,Default,,0,0,0,,♪ HE'S THE GREATEST DOG EVER ♪
+Dialogue: 0,0:00:27.91,0:00:29.81,Default,,0,0,0,,♪ I REALLY THINK SO ♪
+Dialogue: 0,0:00:29.81,0:00:31.12,Default,,0,0,0,,♪ CLIFFORD'S SO LOYAL ♪CLIFFORD!
+Dialogue: 0,0:00:31.12,0:00:32.50,Default,,0,0,0,,♪ HE'S THERE WHEN YOU CALL ♪
+Dialogue: 0,0:00:32.50,0:00:36.74,Default,,0,0,0,,♪ I LOVE CLIFFORD,\NTHE BIG RED DOG ♪
+Dialogue: 0,0:00:36.74,0:00:39.74,Default,,0,0,0,,♪ SO THEY PACKED UP\NTHE FAMILY CAR ♪
+Dialogue: 0,0:00:39.74,0:00:43.60,Default,,0,0,0,,♪ AND THE HOWARDS\NLEFT THE CITY ♪
+Dialogue: 0,0:00:43.60,0:00:47.29,Default,,0,0,0,,♪ THEY MOVED TO BIRDWELL ISLAND\NAND FOUND MANY NEW FRIENDS ♪
+Dialogue: 0,0:00:47.29,0:00:50.53,Default,,0,0,0,,♪ THERE TO GREET\NCLIFFORD AND EMILY ♪
+Dialogue: 0,0:00:50.53,0:00:54.56,Default,,0,0,0,,♪ CLIFFORD'S SO MUCH FUN,\NHE'S A FRIEND TO US ALL ♪
+Dialogue: 0,0:00:54.57,0:00:57.54,Default,,0,0,0,,♪ I LOVE CLIFFORD,\NTHE BIG RED DOG ♪
+Dialogue: 0,0:00:57.53,0:00:58.84,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:00:58.84,0:00:59.77,Default,,0,0,0,,WOOF.
+Dialogue: 0,0:01:11.08,0:01:13.56,Default,,0,0,0,,[EMILY READS ON-SCREEN TEXT]
+Dialogue: 0,0:01:27.36,0:01:29.50,Default,,0,0,0,,[BARKING]
+Dialogue: 0,0:01:32.26,0:01:34.40,Default,,0,0,0,,CLEO, CLIFFORD,\NI'M HERE!
+Dialogue: 0,0:01:34.39,0:01:35.53,Default,,0,0,0,,HUH?
+Dialogue: 0,0:01:38.36,0:01:40.67,Default,,0,0,0,,HEY, WHERE IS\NEVERYONE?
+Dialogue: 0,0:01:49.57,0:01:51.54,Default,,0,0,0,,SOMETHING SMELLS GOOD!
+Dialogue: 0,0:01:51.53,0:01:53.74,Default,,0,0,0,,[SNIFFS]
+Dialogue: 0,0:01:53.74,0:01:54.77,Default,,0,0,0,,WOW!
+Dialogue: 0,0:01:54.77,0:01:57.74,Default,,0,0,0,,SOMETHING LOOKS GOOD, TOO!
+Dialogue: 0,0:01:59.12,0:02:01.33,Default,,0,0,0,,I'M GOING TO ASK CLEO\NIF I CAN HAVE A BITE
+Dialogue: 0,0:02:01.32,0:02:03.04,Default,,0,0,0,,WHEN SHE GETS HERE.
+Dialogue: 0,0:02:08.70,0:02:11.08,Default,,0,0,0,,[YAWNS]
+Dialogue: 0,0:02:46.81,0:02:48.26,Default,,0,0,0,,[SNIFFS]
+Dialogue: 0,0:02:51.74,0:02:54.15,Default,,0,0,0,,MAYBE JUST ONE MORE\NLITTLE BITE...
+Dialogue: 0,0:03:00.36,0:03:02.81,Default,,0,0,0,,WOW! THIS IS GREAT!
+Dialogue: 0,0:03:02.81,0:03:05.26,Default,,0,0,0,,MAYBE JUST ONE MORE\NLITTLE BITE...
+Dialogue: 0,0:03:14.74,0:03:16.22,Default,,0,0,0,,UH-OH.
+Dialogue: 0,0:03:16.22,0:03:18.36,Default,,0,0,0,,I ATE IT ALL!
+Dialogue: 0,0:03:25.53,0:03:26.53,Default,,0,0,0,,HELLO,\NT-BONE.
+Dialogue: 0,0:03:26.53,0:03:27.50,Default,,0,0,0,,[GASPS]\NHUH?!
+Dialogue: 0,0:03:27.50,0:03:29.02,Default,,0,0,0,,OH, U-UH...
+Dialogue: 0,0:03:29.01,0:03:30.53,Default,,0,0,0,,H--HI, MAC.
+Dialogue: 0,0:03:30.53,0:03:32.29,Default,,0,0,0,,WHAT'S\NIN THE BOWL?
+Dialogue: 0,0:03:32.29,0:03:34.02,Default,,0,0,0,,THE BOWL? UH...
+Dialogue: 0,0:03:34.01,0:03:35.60,Default,,0,0,0,,OH, THE BOWL!
+Dialogue: 0,0:03:35.60,0:03:37.63,Default,,0,0,0,,UH...NOTHING.
+Dialogue: 0,0:03:37.63,0:03:39.04,Default,,0,0,0,,[SNIFFS]
+Dialogue: 0,0:03:39.05,0:03:42.40,Default,,0,0,0,,SMELLS LIKE SOMETHING\NREALLY GOOD WAS IN HERE.
+Dialogue: 0,0:03:42.39,0:03:44.56,Default,,0,0,0,,UH, YEAH. WELL...
+Dialogue: 0,0:03:44.57,0:03:46.61,Default,,0,0,0,,MAYBE THERE WAS.
+Dialogue: 0,0:03:46.60,0:03:48.67,Default,,0,0,0,,HI, GUYS!
+Dialogue: 0,0:03:48.67,0:03:50.64,Default,,0,0,0,,YOU GUYS READY\NTO GO TO THE PARK?
+Dialogue: 0,0:03:50.63,0:03:52.60,Default,,0,0,0,,YEAH! LET'S GO\NTO THE PARK!
+Dialogue: 0,0:03:52.60,0:03:53.98,Default,,0,0,0,,BUT WAIT!
+Dialogue: 0,0:03:53.98,0:03:56.84,Default,,0,0,0,,FIRST I WANT YOU GUYS\NTO TRY MY NEW DOG FOOD.
+Dialogue: 0,0:03:56.84,0:04:00.01,Default,,0,0,0,,I SAVED SOME\NSO YOU COULD TASTE.
+Dialogue: 0,0:04:00.01,0:04:01.18,Default,,0,0,0,,HEY!
+Dialogue: 0,0:04:01.19,0:04:03.54,Default,,0,0,0,,WHAT HAPPENED\NTO MY FOOD?
+Dialogue: 0,0:04:03.53,0:04:04.56,Default,,0,0,0,,WHAT DO YOU MEAN?
+Dialogue: 0,0:04:04.57,0:04:07.57,Default,,0,0,0,,IT'S GONE!\NTHAT'S WHAT I MEAN.
+Dialogue: 0,0:04:08.95,0:04:12.29,Default,,0,0,0,,WOW! SOMEONE\NATE EVERY BITE.
+Dialogue: 0,0:04:12.29,0:04:14.74,Default,,0,0,0,,WHO COULD HAVE DONE\NSUCH A THING?
+Dialogue: 0,0:04:14.74,0:04:16.88,Default,,0,0,0,,[WHIMPERS]
+Dialogue: 0,0:04:16.88,0:04:18.02,Default,,0,0,0,,Mac: HMM...
+Dialogue: 0,0:04:18.01,0:04:20.60,Default,,0,0,0,,MAYBE A KIBBLE\NCROOK TOOK IT!
+Dialogue: 0,0:04:21.88,0:04:22.88,Default,,0,0,0,,CROOK?
+Dialogue: 0,0:04:22.88,0:04:24.09,Default,,0,0,0,,OF COURSE.
+Dialogue: 0,0:04:24.08,0:04:25.74,Default,,0,0,0,,WHAT ELSE DO YOU\NCALL A DOG
+Dialogue: 0,0:04:25.74,0:04:27.98,Default,,0,0,0,,WHO STEALS\NFROM ANOTHER DOG?
+Dialogue: 0,0:04:27.98,0:04:31.15,Default,,0,0,0,,T-BONE, DID YOU SEE\NANYONE SUSPICIOUS AROUND HERE?
+Dialogue: 0,0:04:32.57,0:04:34.95,Default,,0,0,0,,UH...I MIGHT HAVE\NSEEN A DOG
+Dialogue: 0,0:04:34.95,0:04:37.23,Default,,0,0,0,,RUNNING AWAY\NDOWN THE STREET.
+Dialogue: 0,0:04:37.22,0:04:39.12,Default,,0,0,0,,WHICH WAY\NDID HE GO?
+Dialogue: 0,0:04:39.12,0:04:41.53,Default,,0,0,0,,WELL, UH...I THINK\NHE WAS HEADED TOWARD
+Dialogue: 0,0:04:41.53,0:04:43.46,Default,,0,0,0,,THE TOURIST DOCK!
+Dialogue: 0,0:04:43.46,0:04:44.60,Default,,0,0,0,,LET'S\NGO FIND HIM
+Dialogue: 0,0:04:44.60,0:04:46.88,Default,,0,0,0,,AND MAKE HIM\NAPOLOGIZE\NTO YOU, CLEO.
+Dialogue: 0,0:04:46.88,0:04:48.22,Default,,0,0,0,,OKAY!
+Dialogue: 0,0:04:48.22,0:04:49.88,Default,,0,0,0,,I DON'T KNOW, GUYS.
+Dialogue: 0,0:04:49.88,0:04:51.71,Default,,0,0,0,,HE WAS PRETTY BIG.
+Dialogue: 0,0:04:51.70,0:04:53.91,Default,,0,0,0,,BIGGER THAN\NCLIFFORD?
+Dialogue: 0,0:04:53.91,0:04:55.26,Default,,0,0,0,,I DON'T\NTHINK SO.
+Dialogue: 0,0:04:55.26,0:04:57.85,Default,,0,0,0,,COME ON!\NLET'S GO\NGET HIM!
+Dialogue: 0,0:04:57.84,0:04:59.39,Default,,0,0,0,,OKAY!
+Dialogue: 0,0:04:59.39,0:05:01.25,Default,,0,0,0,,RIGHT BEHIND YOU!
+Dialogue: 0,0:05:02.70,0:05:04.67,Default,,0,0,0,,[WHIMPERS]\NOHH...BOY.
+Dialogue: 0,0:05:05.98,0:05:08.26,Default,,0,0,0,,[SNIFFING]
+Dialogue: 0,0:05:12.88,0:05:14.57,Default,,0,0,0,,WE'LL FIND THAT\NKIBBLE CROOK
+Dialogue: 0,0:05:14.57,0:05:17.09,Default,,0,0,0,,IF IT TAKES\NALL DAY!
+Dialogue: 0,0:05:28.70,0:05:30.11,Default,,0,0,0,,OKAY, GUYS.
+Dialogue: 0,0:05:30.12,0:05:33.67,Default,,0,0,0,,SPREAD OUT AND SMELL\NFOR ANYTHING UNUSUAL.
+Dialogue: 0,0:05:43.46,0:05:44.53,Default,,0,0,0,,[SNEEZES]
+Dialogue: 0,0:05:47.81,0:05:49.26,Default,,0,0,0,,SORRY!
+Dialogue: 0,0:05:50.91,0:05:52.29,Default,,0,0,0,,OHH...
+Dialogue: 0,0:05:52.29,0:05:54.12,Default,,0,0,0,,THEY'RE NOT GOING TO\NFIND ANYONE.
+Dialogue: 0,0:05:54.12,0:05:57.22,Default,,0,0,0,,THE ONLY KIBBLE CROOK\NAROUND HERE IS ME.
+Dialogue: 0,0:05:58.88,0:05:59.88,Default,,0,0,0,,[BARKING]
+Dialogue: 0,0:05:59.88,0:06:01.09,Default,,0,0,0,,AAH!
+Dialogue: 0,0:06:04.67,0:06:06.95,Default,,0,0,0,,[SNIFFS]\NWHO'S IN THERE?
+Dialogue: 0,0:06:06.95,0:06:08.54,Default,,0,0,0,,[BARKING]WHOA!
+Dialogue: 0,0:06:08.53,0:06:10.39,Default,,0,0,0,,I--IS SOMEONE\NIN THERE?
+Dialogue: 0,0:06:10.39,0:06:11.63,Default,,0,0,0,,FIND SOMETHING?
+Dialogue: 0,0:06:11.63,0:06:13.25,Default,,0,0,0,,OH, AH, OH, HEY!
+Dialogue: 0,0:06:13.26,0:06:14.64,Default,,0,0,0,,YEAH! OH...
+Dialogue: 0,0:06:14.63,0:06:16.39,Default,,0,0,0,,MAYBE IT'S THE CROOK!
+Dialogue: 0,0:06:16.39,0:06:17.91,Default,,0,0,0,,[SNIFFS]
+Dialogue: 0,0:06:21.74,0:06:24.71,Default,,0,0,0,,CAREFUL. YOU NEVER KNOW\NWHAT A DOG LIKE THIS
+Dialogue: 0,0:06:24.70,0:06:26.11,Default,,0,0,0,,MIGHT DO.
+Dialogue: 0,0:06:26.12,0:06:29.91,Default,,0,0,0,,YEAH! ESPECIALLY\NONE STUFFED\NWITH MY KIBBLE!
+Dialogue: 0,0:06:29.91,0:06:31.43,Default,,0,0,0,,STAND BACK, GUYS.
+Dialogue: 0,0:06:31.43,0:06:33.47,Default,,0,0,0,,I'M GOING TO\NBLOW HIS COVER!
+Dialogue: 0,0:06:35.88,0:06:38.43,Default,,0,0,0,,[BARKING]
+Dialogue: 0,0:06:38.43,0:06:41.05,Default,,0,0,0,,WHAT IN THE WORLD\NARE THOSE?
+Dialogue: 0,0:06:44.05,0:06:45.74,Default,,0,0,0,,WELL, THEY'RE STUFFED,\NALL RIGHT,
+Dialogue: 0,0:06:45.74,0:06:47.53,Default,,0,0,0,,BUT NOT WITH\NCLEO'S KIBBLE.
+Dialogue: 0,0:06:47.53,0:06:49.36,Default,,0,0,0,,I'LL JUST PUT\NTHESE BACK.
+Dialogue: 0,0:06:52.98,0:06:55.50,Default,,0,0,0,,YOU KNOW,\NMAYBE WE SHOULD\NJUST GIVE UP.
+Dialogue: 0,0:06:55.50,0:06:58.71,Default,,0,0,0,,I MEAN, IT WAS\NONLY A LITTLE\NDOG FOOD.
+Dialogue: 0,0:06:58.70,0:07:00.98,Default,,0,0,0,,IT WAS MY LITTLE\NDOG FOOD.
+Dialogue: 0,0:07:00.98,0:07:04.43,Default,,0,0,0,,AND THAT DOG\NSHOULDN'T HAVE TAKEN IT\NWITHOUT ASKING.
+Dialogue: 0,0:07:04.43,0:07:05.84,Default,,0,0,0,,OH, YEAH.
+Dialogue: 0,0:07:05.84,0:07:08.84,Default,,0,0,0,,COME ON, EVERYONE.\NLET'S CONTINUE\NTHE INVESTIGATION.
+Dialogue: 0,0:07:08.84,0:07:09.84,Default,,0,0,0,,RIGHT!
+Dialogue: 0,0:07:09.84,0:07:11.29,Default,,0,0,0,,LET'S GO!
+Dialogue: 0,0:07:20.81,0:07:22.53,Default,,0,0,0,,WHERE ARE WE\NHEADED, MAC?
+Dialogue: 0,0:07:22.53,0:07:24.94,Default,,0,0,0,,EVERY CROOK NEEDS\NA GOOD HIDEOUT, CLIFFORD,
+Dialogue: 0,0:07:24.95,0:07:28.12,Default,,0,0,0,,AND THESE CAVES\NARE THE PERFECT THING.
+Dialogue: 0,0:07:28.12,0:07:31.40,Default,,0,0,0,,OH, WOW. YOU REALLY\NKNOW YOUR STUFF, MAC.
+Dialogue: 0,0:07:31.39,0:07:33.08,Default,,0,0,0,,THINK HE MIGHT\NBE IN HERE?
+Dialogue: 0,0:07:33.08,0:07:34.91,Default,,0,0,0,,HELLO!
+Dialogue: 0,0:07:34.91,0:07:36.22,Default,,0,0,0,,[ECHO]\NHELLO!
+Dialogue: 0,0:07:36.22,0:07:38.01,Default,,0,0,0,,I THINK HE'S HERE!
+Dialogue: 0,0:07:38.01,0:07:39.63,Default,,0,0,0,,HE CAN'T\NESCAPE NOW.
+Dialogue: 0,0:07:39.63,0:07:41.46,Default,,0,0,0,,LET'S GO GET HIM!
+Dialogue: 0,0:07:41.46,0:07:42.53,Default,,0,0,0,,W--WAIT!
+Dialogue: 0,0:07:42.53,0:07:43.77,Default,,0,0,0,,WHOA!\NUNH!
+Dialogue: 0,0:07:46.26,0:07:47.74,Default,,0,0,0,,WHAT?\NWHAT?
+Dialogue: 0,0:07:47.74,0:07:50.98,Default,,0,0,0,,UH...I DON'T THINK\NYOU SHOULD GO\NIN THERE.
+Dialogue: 0,0:07:50.98,0:07:52.60,Default,,0,0,0,,WHY NOT?
+Dialogue: 0,0:07:52.60,0:07:54.29,Default,,0,0,0,,BECAUSE...
+Dialogue: 0,0:07:54.29,0:07:56.46,Default,,0,0,0,,BECAUSE...I...
+Dialogue: 0,0:07:56.46,0:07:59.49,Default,,0,0,0,,BECAUSE YOU WHAT,\NT-BONE?
+Dialogue: 0,0:07:59.50,0:08:02.33,Default,,0,0,0,,BECAUSE...\NI'M THE ONE WHO...
+Dialogue: 0,0:08:05.60,0:08:06.81,Default,,0,0,0,,WHO...
+Dialogue: 0,0:08:06.81,0:08:08.98,Default,,0,0,0,,WHO WANTS TO GO\NIN THERE ALONE.
+Dialogue: 0,0:08:08.98,0:08:10.64,Default,,0,0,0,,YOU DO?
+Dialogue: 0,0:08:13.29,0:08:15.53,Default,,0,0,0,,THAT'S REALLY\NBRAVE OF YOU, T.
+Dialogue: 0,0:08:15.53,0:08:18.12,Default,,0,0,0,,YEAH, WELL, MAYBE\NI CAN TALK TO HIM,
+Dialogue: 0,0:08:18.12,0:08:21.12,Default,,0,0,0,,UM, GET HIM\NTO APOLOGIZE\NOR SOMETHING.
+Dialogue: 0,0:08:21.12,0:08:22.98,Default,,0,0,0,,I'LL GO\NWITH YOU.
+Dialogue: 0,0:08:22.98,0:08:25.98,Default,,0,0,0,,THAT'S OKAY, CLIFFORD.\NI'D RATHER GO ALONE.
+Dialogue: 0,0:08:25.98,0:08:28.36,Default,,0,0,0,,WELL...OKAY!
+Dialogue: 0,0:08:28.36,0:08:30.22,Default,,0,0,0,,IF YOU WANT TO.
+Dialogue: 0,0:08:30.22,0:08:32.01,Default,,0,0,0,,BE CAREFUL,\NT-BONE.
+Dialogue: 0,0:08:32.01,0:08:34.25,Default,,0,0,0,,DOGS LIKE THIS\NDON'T LIKE\NTO ADMIT
+Dialogue: 0,0:08:34.26,0:08:36.54,Default,,0,0,0,,WHEN THEY HAVE\NMADE A MISTAKE.
+Dialogue: 0,0:08:36.53,0:08:38.94,Default,,0,0,0,,YEAH. I KNOW.
+Dialogue: 0,0:08:40.46,0:08:43.39,Default,,0,0,0,,OKAY, HERE I GO!
+Dialogue: 0,0:08:49.98,0:08:51.95,Default,,0,0,0,,Clifford: I WONDER IF\NT'S FOUND ANYTHING.
+Dialogue: 0,0:08:51.95,0:08:54.02,Default,,0,0,0,,I WONDER IF HE'S OKAY.
+Dialogue: 0,0:08:54.01,0:08:56.91,Default,,0,0,0,,I WONDER IF WE SHOULD\NGO IN AND CHECK ON HIM.
+Dialogue: 0,0:08:56.91,0:09:00.50,Default,,0,0,0,,I WONDER IF YOU\NCOULD STAND STILL\NFOR A MINUTE.
+Dialogue: 0,0:09:00.50,0:09:02.81,Default,,0,0,0,,YOU'RE MAKING A HOLE\NIN THE GROUND!
+Dialogue: 0,0:09:04.53,0:09:06.29,Default,,0,0,0,,SORRY.\NIT'S JUST THAT
+Dialogue: 0,0:09:06.29,0:09:08.29,Default,,0,0,0,,I'M WORRIED\NABOUT T-BONE.
+Dialogue: 0,0:09:08.29,0:09:10.12,Default,,0,0,0,,MAYBE WE SHOULD\NGO IN AFTER HIM.
+Dialogue: 0,0:09:10.12,0:09:13.19,Default,,0,0,0,,HE REALLY WANTED\NTO DO IT ALONE.
+Dialogue: 0,0:09:13.19,0:09:16.05,Default,,0,0,0,,YOU'RE RIGHT.\NI JUST HOPE\NHE'S OKAY.
+Dialogue: 0,0:09:18.46,0:09:21.32,Default,,0,0,0,,OH, BOY! I'VE REALLY\NDONE IT NOW!
+Dialogue: 0,0:09:21.32,0:09:24.63,Default,,0,0,0,,I'M NEVER GOING TO BE\NABLE TO TELL CLEO
+Dialogue: 0,0:09:24.63,0:09:26.80,Default,,0,0,0,,THAT I'M THE REAL\NKIBBLE CROOK.
+Dialogue: 0,0:09:26.81,0:09:28.57,Default,,0,0,0,,[ECHO]\NREAL KIBBLE CROOK.
+Dialogue: 0,0:09:28.57,0:09:30.09,Default,,0,0,0,,REAL KIBBLE CROOK.
+Dialogue: 0,0:09:30.08,0:09:31.53,Default,,0,0,0,,REAL KIBBLE CROOK.
+Dialogue: 0,0:09:31.53,0:09:33.43,Default,,0,0,0,,I KNOW! I KNOW!
+Dialogue: 0,0:09:33.43,0:09:35.26,Default,,0,0,0,,[ECHO]\NI KNOW! I KNOW!
+Dialogue: 0,0:09:35.26,0:09:37.74,Default,,0,0,0,,I KNOW! I KNOW!
+Dialogue: 0,0:09:37.74,0:09:39.95,Default,,0,0,0,,BUT I HAVE TO TELL HER.
+Dialogue: 0,0:09:39.95,0:09:43.78,Default,,0,0,0,,I JUST WISH I'D TOLD HER\NTHE TRUTH IN THE FIRST PLACE.
+Dialogue: 0,0:09:43.77,0:09:45.77,Default,,0,0,0,,OH, WELL.
+Dialogue: 0,0:09:45.77,0:09:47.18,Default,,0,0,0,,HERE I GO.
+Dialogue: 0,0:09:56.46,0:09:59.74,Default,,0,0,0,,UH, CLIFFORD.\NI REALLY THINK
+Dialogue: 0,0:09:59.74,0:10:00.95,Default,,0,0,0,,IT'S TIME\NFOR YOU TO STOP.
+Dialogue: 0,0:10:00.95,0:10:03.64,Default,,0,0,0,,I HAVE TO AGREE\NWITH CLEO.
+Dialogue: 0,0:10:04.77,0:10:06.12,Default,,0,0,0,,I CAN'T HELP IT!
+Dialogue: 0,0:10:06.12,0:10:08.71,Default,,0,0,0,,I'M WORRIED\NABOUT T-BONE.
+Dialogue: 0,0:10:08.70,0:10:11.60,Default,,0,0,0,,MAYBE IT'S TIME\NTO GO IN AFTER HIM NOW.
+Dialogue: 0,0:10:11.60,0:10:12.95,Default,,0,0,0,,YEAH.\NLET'S GO.
+Dialogue: 0,0:10:15.36,0:10:16.77,Default,,0,0,0,,T-BONE!
+Dialogue: 0,0:10:16.77,0:10:17.94,Default,,0,0,0,,ARE YOU OKAY?
+Dialogue: 0,0:10:17.95,0:10:19.29,Default,,0,0,0,,WHERE'S\NTHE CROOK?
+Dialogue: 0,0:10:19.29,0:10:21.08,Default,,0,0,0,,DID YOU\NFIND HIM?
+Dialogue: 0,0:10:21.08,0:10:24.12,Default,,0,0,0,,YEAH.\NI FOUND THE CROOK.
+Dialogue: 0,0:10:24.12,0:10:26.26,Default,,0,0,0,,I WANT TO\NTALK TO HIM!
+Dialogue: 0,0:10:26.26,0:10:28.81,Default,,0,0,0,,WHERE IS HE?
+Dialogue: 0,0:10:28.81,0:10:31.19,Default,,0,0,0,,HE'S RIGHT HERE.
+Dialogue: 0,0:10:31.19,0:10:32.47,Default,,0,0,0,,HUH?\NHUH?
+Dialogue: 0,0:10:33.70,0:10:35.39,Default,,0,0,0,,WHAT DO YOU MEAN, T?
+Dialogue: 0,0:10:35.39,0:10:37.46,Default,,0,0,0,,I MEAN...
+Dialogue: 0,0:10:37.46,0:10:39.81,Default,,0,0,0,,I--I'M\NTHE KIBBLE CROOK.
+Dialogue: 0,0:10:39.81,0:10:42.71,Default,,0,0,0,,I'M THE ONE WHO ATE\NYOUR DOG FOOD, CLEO.
+Dialogue: 0,0:10:42.70,0:10:44.15,Default,,0,0,0,,I'M REALLY SORRY.
+Dialogue: 0,0:10:44.15,0:10:47.19,Default,,0,0,0,,WHY DIDN'T YOU JUST\NTELL ME BEFORE, T-BONE?
+Dialogue: 0,0:10:47.19,0:10:50.22,Default,,0,0,0,,I GUESS I WAS\NAFRAID TO AT FIRST.
+Dialogue: 0,0:10:50.22,0:10:53.39,Default,,0,0,0,,I--I THOUGHT\NYOU'D BE MAD.
+Dialogue: 0,0:10:53.39,0:10:55.80,Default,,0,0,0,,AND THEN I WANTED\NTO TELL YOU,
+Dialogue: 0,0:10:55.81,0:10:59.74,Default,,0,0,0,,BUT IT KEPT GETTING\NHARDER AND HARDER!
+Dialogue: 0,0:10:59.74,0:11:02.29,Default,,0,0,0,,BUT I PROMISE,\NFROM NOW ON,
+Dialogue: 0,0:11:02.29,0:11:04.77,Default,,0,0,0,,I'M ALWAYS GOING TO\NTELL THE TRUTH
+Dialogue: 0,0:11:04.77,0:11:06.01,Default,,0,0,0,,RIGHT FROM\NTHE BEGINNING,
+Dialogue: 0,0:11:06.01,0:11:08.98,Default,,0,0,0,,EVEN IF I THINK\NSOMEONE MIGHT GET MAD.
+Dialogue: 0,0:11:08.98,0:11:11.46,Default,,0,0,0,,YOU KNOW, T,\NI PROBABLY WOULD'VE\NBEEN A LITTLE MAD,
+Dialogue: 0,0:11:11.46,0:11:13.46,Default,,0,0,0,,BUT ALL\NI REALLY WANTED\NWAS AN APOLOGY.
+Dialogue: 0,0:11:13.46,0:11:15.70,Default,,0,0,0,,ONCE I GOT THAT,\NI'D BE OVER IT.
+Dialogue: 0,0:11:15.70,0:11:18.36,Default,,0,0,0,,A--ARE YOU MAD\NAT ME NOW?
+Dialogue: 0,0:11:18.36,0:11:20.08,Default,,0,0,0,,YEAH!
+Dialogue: 0,0:11:20.08,0:11:21.43,Default,,0,0,0,,YOU ARE?
+Dialogue: 0,0:11:21.43,0:11:22.43,Default,,0,0,0,,YEP!
+Dialogue: 0,0:11:22.43,0:11:23.57,Default,,0,0,0,,[WHIMPERS]
+Dialogue: 0,0:11:26.77,0:11:29.01,Default,,0,0,0,,BUT NOW I'M OVER IT.
+Dialogue: 0,0:11:29.01,0:11:30.29,Default,,0,0,0,,HUH?
+Dialogue: 0,0:11:30.29,0:11:31.39,Default,,0,0,0,,GREAT!
+Dialogue: 0,0:11:31.39,0:11:33.36,Default,,0,0,0,,[LAUGHS]\NCOME ON, EVERYONE.
+Dialogue: 0,0:11:33.36,0:11:36.57,Default,,0,0,0,,LET'S GO BACK\NTO MY HOUSE AND TRY\NMY NEW DOG FOOD!
+Dialogue: 0,0:11:36.57,0:11:37.67,Default,,0,0,0,,GREAT!
+Dialogue: 0,0:11:39.63,0:11:40.60,Default,,0,0,0,,YEAH!
+Dialogue: 0,0:11:43.26,0:11:44.92,Default,,0,0,0,,WHAHOO!
+Dialogue: 0,0:11:44.91,0:11:48.60,Default,,0,0,0,,[STOMACH RUMBLES]
+Dialogue: 0,0:11:48.60,0:11:50.43,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:12:02.29,0:12:04.08,Default,,0,0,0,,Emily: CLIFFORD!
+Dialogue: 0,0:12:09.32,0:12:10.80,Default,,0,0,0,,IT'S STORY TIME!
+Dialogue: 0,0:12:10.81,0:12:12.57,Default,,0,0,0,,YOU WANT TO HEAR\NA SPECKLE STORY,
+Dialogue: 0,0:12:12.57,0:12:14.50,Default,,0,0,0,,DON'T YOU?WOOF WOOF.
+Dialogue: 0,0:12:14.50,0:12:16.33,Default,,0,0,0,,[LAUGHS]\NI THOUGHT SO.
+Dialogue: 0,0:12:16.32,0:12:18.80,Default,,0,0,0,,HE'S YOUR FAVORITE.
+Dialogue: 0,0:12:18.81,0:12:23.15,Default,,0,0,0,,Emily: TODAY'S STORY IS\N"SPECKLE AND THE NEW BALL."
+Dialogue: 0,0:12:23.15,0:12:26.98,Default,,0,0,0,,"ONE DAY, REBA WAS SHOWING\NSPECKLE HER NEW RED BALL.
+Dialogue: 0,0:12:26.98,0:12:29.33,Default,,0,0,0,,"SHE BOUNCED\NTHE BALL SO HIGH,
+Dialogue: 0,0:12:29.32,0:12:31.56,Default,,0,0,0,,"IT ALMOST\NTOUCHED THE CLOUDS!
+Dialogue: 0,0:12:31.57,0:12:33.92,Default,,0,0,0,,"'THAT IS A GREAT BALL,'\NSAID SPECKLE.
+Dialogue: 0,0:12:33.91,0:12:35.57,Default,,0,0,0,,"'IT SURE IS,'\NAGREED REBA.
+Dialogue: 0,0:12:35.57,0:12:39.40,Default,,0,0,0,,"'IN FACT, I'LL BET RAVI WOULD\NLIKE TO PLAY WITH IT, TOO.'
+Dialogue: 0,0:12:39.39,0:12:42.70,Default,,0,0,0,,"AND SHE WALKED AWAY,\NTAKING HER NEW BALL WITH HER.
+Dialogue: 0,0:12:42.70,0:12:45.70,Default,,0,0,0,,"'I THOUGHT SHE WANTED\NTO PLAY WITH ME,' HE SIGHED.
+Dialogue: 0,0:12:45.70,0:12:47.80,Default,,0,0,0,,HE WAS EVEN A LITTLE SAD.
+Dialogue: 0,0:12:47.81,0:12:51.05,Default,,0,0,0,,"'BUT REBA CAN PLAY\NWITH WHOEVER SHE WANTS,'\NSPECKLE THOUGHT,
+Dialogue: 0,0:12:51.05,0:12:53.33,Default,,0,0,0,,"AND HE WENT BACK\NTO HIS SANDBOX.
+Dialogue: 0,0:12:55.60,0:12:57.91,Default,,0,0,0,,"HE BEGAN BUILDING\NA SANDCASTLE
+Dialogue: 0,0:12:57.91,0:13:01.32,Default,,0,0,0,,"WHEN REBA'S NEW BALL\NSUDDENLY LANDED AT HIS FEET!
+Dialogue: 0,0:13:02.81,0:13:05.98,Default,,0,0,0,,"SPECKLE LOOKED UP\NAND SAW REBA AND RAVI.
+Dialogue: 0,0:13:05.98,0:13:08.53,Default,,0,0,0,,"'ARE YOU READY TO PLAY BALL?'\NASKED REBA.
+Dialogue: 0,0:13:08.53,0:13:10.88,Default,,0,0,0,,"SPECKLE REALIZED\NTHAT ALL ALONG
+Dialogue: 0,0:13:10.88,0:13:13.91,Default,,0,0,0,,"REBA HAD WANTED TO PLAY\NWITH RAVI AND HIM.
+Dialogue: 0,0:13:13.91,0:13:15.67,Default,,0,0,0,,"'OKAY,' HE YELLED BACK.
+Dialogue: 0,0:13:15.67,0:13:18.39,Default,,0,0,0,,"AND THE THREE OF THEM\NLAUGHED AND PLAYED
+Dialogue: 0,0:13:18.39,0:13:21.18,Default,,0,0,0,,"AND HAD A WONDERFUL DAY.
+Dialogue: 0,0:13:21.19,0:13:23.33,Default,,0,0,0,,"THE END."
+Dialogue: 0,0:13:23.32,0:13:25.42,Default,,0,0,0,,THAT WAS A GREAT STORY.
+Dialogue: 0,0:13:25.43,0:13:27.47,Default,,0,0,0,,ISN'T READING FUN?
+Dialogue: 0,0:13:27.46,0:13:28.60,Default,,0,0,0,,WOOF.
+Dialogue: 0,0:13:30.05,0:13:31.02,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:13:40.98,0:13:43.81,Default,,0,0,0,,[EMILY READS ON-SCREEN TEXT]
+Dialogue: 0,0:13:57.84,0:13:58.94,Default,,0,0,0,,Emily: OH, GET IT!
+Dialogue: 0,0:13:58.95,0:14:00.67,Default,,0,0,0,,Charley:\NI GOT IT! I GOT IT!
+Dialogue: 0,0:14:00.67,0:14:03.26,Default,,0,0,0,,HIT IT HERE!\NHIT IT HERE!
+Dialogue: 0,0:14:11.12,0:14:12.95,Default,,0,0,0,,NICE CATCH,\NCLIFFORD!
+Dialogue: 0,0:14:12.95,0:14:14.50,Default,,0,0,0,,NOW SEND IT\NBACK TO THEM!
+Dialogue: 0,0:14:14.50,0:14:15.81,Default,,0,0,0,,RIGHT!
+Dialogue: 0,0:14:18.63,0:14:20.22,Default,,0,0,0,,WHOA-HO-HO!
+Dialogue: 0,0:14:21.67,0:14:23.19,Default,,0,0,0,,GREAT SHOT,\NCLIFFORD.
+Dialogue: 0,0:14:23.19,0:14:24.88,Default,,0,0,0,,YES, EXCELLENT.
+Dialogue: 0,0:14:24.88,0:14:26.19,Default,,0,0,0,,YOU GOING\NSOMEWHERE, DAD?
+Dialogue: 0,0:14:26.19,0:14:29.16,Default,,0,0,0,,I HAVE AN APPOINTMENT\NWITH DR. MIYORI TODAY,\NCHARLEY.
+Dialogue: 0,0:14:29.15,0:14:30.88,Default,,0,0,0,,I THINK I NEED\NA NEW PAIR OF GLASSES.
+Dialogue: 0,0:14:30.88,0:14:34.26,Default,,0,0,0,,CAN WE STAY HERE, DAD?\NI COULD KEEP AN EYE\NON THINGS FOR YOU.
+Dialogue: 0,0:14:34.26,0:14:37.05,Default,,0,0,0,,WELL, I SUPPOSE\NIT WOULD BE OKAY.
+Dialogue: 0,0:14:37.05,0:14:38.22,Default,,0,0,0,,YES!
+Dialogue: 0,0:14:38.22,0:14:39.77,Default,,0,0,0,,BUT IF YOU TWO\NNEED ANYTHING,
+Dialogue: 0,0:14:39.77,0:14:41.12,Default,,0,0,0,,BE SURE\NAND ASK PEDRO.
+Dialogue: 0,0:14:41.12,0:14:42.64,Default,,0,0,0,,HE'LL BE WORKING\NNEXT DOOR TODAY.
+Dialogue: 0,0:14:42.63,0:14:44.08,Default,,0,0,0,,WE WILL.
+Dialogue: 0,0:14:44.08,0:14:46.18,Default,,0,0,0,,OKAY, THEN.\NI'LL BE BACK\NIN ABOUT AN HOUR.
+Dialogue: 0,0:14:46.19,0:14:47.64,Default,,0,0,0,,SEE YOU SOON!\NBYE-BYE!
+Dialogue: 0,0:14:47.63,0:14:49.25,Default,,0,0,0,,HEY, EMILY ELIZABETH,
+Dialogue: 0,0:14:49.26,0:14:50.78,Default,,0,0,0,,WANT AN ICE CREAM CONE?
+Dialogue: 0,0:14:50.77,0:14:52.15,Default,,0,0,0,,CAN WE?
+Dialogue: 0,0:14:52.15,0:14:54.70,Default,,0,0,0,,SURE. MY DAD LETS ME\NHAVE THEM ALL THE TIME.
+Dialogue: 0,0:15:05.84,0:15:09.36,Default,,0,0,0,,WOW! I DIDN'T KNOW\NYOU KNEW HOW TO WORK\NTHIS THING.
+Dialogue: 0,0:15:09.36,0:15:11.67,Default,,0,0,0,,AH, IT'S NO\NBIG DEAL.
+Dialogue: 0,0:15:11.67,0:15:12.84,Default,,0,0,0,,HERE YOU GO.
+Dialogue: 0,0:15:12.84,0:15:15.32,Default,,0,0,0,,EXCUSE ME.\NCAN I GET ONE\NOF THOSE, TOO?
+Dialogue: 0,0:15:15.32,0:15:16.70,Default,,0,0,0,,UH...
+Dialogue: 0,0:15:16.70,0:15:18.70,Default,,0,0,0,,SORRY. IT'S CLOSED\NRIGHT NOW.
+Dialogue: 0,0:15:18.70,0:15:20.98,Default,,0,0,0,,BUT I CAN\NGIVE YOU ONE.
+Dialogue: 0,0:15:23.91,0:15:26.12,Default,,0,0,0,,CHARLEY, DO YOU THINK\NYOU SHOULD?
+Dialogue: 0,0:15:26.12,0:15:28.36,Default,,0,0,0,,SURE! I HELP MY DAD\NALL THE TIME.
+Dialogue: 0,0:15:28.36,0:15:30.15,Default,,0,0,0,,IF YOU'RE SURE\NIT'S OKAY...
+Dialogue: 0,0:15:30.15,0:15:31.91,Default,,0,0,0,,IT'S NO PROBLEM.\NREALLY.
+Dialogue: 0,0:15:31.91,0:15:33.50,Default,,0,0,0,,THERE YOU\NGO, SIR.
+Dialogue: 0,0:15:33.50,0:15:34.98,Default,,0,0,0,,THANKS SO MUCH.
+Dialogue: 0,0:15:38.15,0:15:40.43,Default,,0,0,0,,THAT WAS GREAT,\NCHARLEY!
+Dialogue: 0,0:15:40.43,0:15:43.29,Default,,0,0,0,,YOUR DAD'S GOING TO\NBE SO PROUD OF YOU.
+Dialogue: 0,0:15:43.29,0:15:45.29,Default,,0,0,0,,THANKS.
+Dialogue: 0,0:15:45.29,0:15:47.26,Default,,0,0,0,,COME ON,\NLET'S PLAY.
+Dialogue: 0,0:15:47.26,0:15:49.29,Default,,0,0,0,,CAN WE GET\NTWO CONES, PLEASE?
+Dialogue: 0,0:15:51.32,0:15:52.67,Default,,0,0,0,,UH...OKAY.
+Dialogue: 0,0:15:54.22,0:15:56.81,Default,,0,0,0,,I DON'T THINK\NTHEY'RE PLAYING ANYMORE.
+Dialogue: 0,0:15:56.81,0:15:59.81,Default,,0,0,0,,IT'S TOO HOT\NFOR HOCKEY, ANYWAY.
+Dialogue: 0,0:15:59.81,0:16:01.84,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:16:01.84,0:16:02.84,Default,,0,0,0,,I WISH WE HAD
+Dialogue: 0,0:16:02.84,0:16:06.67,Default,,0,0,0,,SOME OF THAT\NICE CREAM-MMM!
+Dialogue: 0,0:16:06.67,0:16:08.02,Default,,0,0,0,,THERE YOU GO.
+Dialogue: 0,0:16:08.01,0:16:09.15,Default,,0,0,0,,HEY, THANKS!
+Dialogue: 0,0:16:10.57,0:16:12.95,Default,,0,0,0,,COME AGAIN!
+Dialogue: 0,0:16:23.60,0:16:25.12,Default,,0,0,0,,BOY, IS IT HOT.
+Dialogue: 0,0:16:25.12,0:16:27.78,Default,,0,0,0,,WHAT I WOULDN'T GIVE\NFOR AN ICE CREAM CONE.
+Dialogue: 0,0:16:27.77,0:16:29.43,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:16:29.43,0:16:31.40,Default,,0,0,0,,LOOK AT ALL\NTHE TOURISTS!
+Dialogue: 0,0:16:31.39,0:16:33.29,Default,,0,0,0,,GET READY,\NEMILY ELIZABETH.
+Dialogue: 0,0:16:33.29,0:16:35.53,Default,,0,0,0,,WE'RE GOING TO DO\NSOME BUSINESS.
+Dialogue: 0,0:16:35.53,0:16:37.19,Default,,0,0,0,,OKAY!
+Dialogue: 0,0:16:45.05,0:16:47.05,Default,,0,0,0,,THANKS FOR HELPING ME,\NEMILY ELIZABETH.
+Dialogue: 0,0:16:47.05,0:16:49.64,Default,,0,0,0,,I COULD NEVER DO\NTHIS BY MYSELF.
+Dialogue: 0,0:16:49.63,0:16:51.60,Default,,0,0,0,,WE'VE GOT LOTS\NOF HELP, CHARLEY.
+Dialogue: 0,0:16:51.60,0:16:53.81,Default,,0,0,0,,RIGHT, CLEO?
+Dialogue: 0,0:16:53.81,0:16:54.84,Default,,0,0,0,,[BARKS]
+Dialogue: 0,0:17:17.26,0:17:20.16,Default,,0,0,0,,AH. ICE CREAM\NAND A GIANT FAN.
+Dialogue: 0,0:17:20.15,0:17:22.12,Default,,0,0,0,,WHAT A PERFECT\NWAY TO COOL OFF
+Dialogue: 0,0:17:22.12,0:17:23.57,Default,,0,0,0,,ON A HOT\NSUMMER DAY.
+Dialogue: 0,0:17:23.57,0:17:25.57,Default,,0,0,0,,YEAH, I'LL DEFINITELY\NBE COMING BACK
+Dialogue: 0,0:17:25.57,0:17:27.29,Default,,0,0,0,,TO THIS PLACE AGAIN.
+Dialogue: 0,0:17:29.08,0:17:31.46,Default,,0,0,0,,WHEW! I'M GETTING\NKIND OF TIRED.
+Dialogue: 0,0:17:31.46,0:17:34.56,Default,,0,0,0,,ME, TOO.\NIS IT ALWAYS\NTHIS BUSY?
+Dialogue: 0,0:17:34.57,0:17:36.57,Default,,0,0,0,,SOMETIMES\NIT'S BUSIER!
+Dialogue: 0,0:17:36.57,0:17:39.23,Default,,0,0,0,,I DON'T KNOW\NHOW MY DAD\NDOES IT ALL.
+Dialogue: 0,0:17:39.22,0:17:41.67,Default,,0,0,0,,UH...CHARLEY,\NTHAT'S HIGH\NENOUGH.
+Dialogue: 0,0:17:44.01,0:17:46.56,Default,,0,0,0,,CHARLEY,\NTURN IT OFF!
+Dialogue: 0,0:17:46.57,0:17:48.36,Default,,0,0,0,,I'M...TRYING!
+Dialogue: 0,0:17:49.63,0:17:51.29,Default,,0,0,0,,WHAT'S WRONG\NWITH IT?
+Dialogue: 0,0:17:51.29,0:17:53.70,Default,,0,0,0,,I DON'T KNOW!\NIT'S STUCK!
+Dialogue: 0,0:17:53.70,0:17:54.70,Default,,0,0,0,,[GASPS]
+Dialogue: 0,0:17:54.70,0:17:56.53,Default,,0,0,0,,EMILY, QUICK!
+Dialogue: 0,0:17:56.53,0:17:58.08,Default,,0,0,0,,GET SOME CONES!
+Dialogue: 0,0:17:58.08,0:17:59.15,Default,,0,0,0,,HERE.
+Dialogue: 0,0:18:01.08,0:18:04.12,Default,,0,0,0,,BUT WHAT\NDO WE DO WITH THEM\NWHEN THEY'RE FULL?
+Dialogue: 0,0:18:20.84,0:18:24.74,Default,,0,0,0,,WOW! LOOK AT\NALL THE ICE CREAM!
+Dialogue: 0,0:18:28.81,0:18:30.19,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:18:32.12,0:18:33.71,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:18:33.70,0:18:35.70,Default,,0,0,0,,WHOO-HOO!\NWHOA!
+Dialogue: 0,0:18:35.70,0:18:37.22,Default,,0,0,0,,WHEE!
+Dialogue: 0,0:18:39.60,0:18:41.39,Default,,0,0,0,,Man: OH, WONDERFUL!
+Dialogue: 0,0:18:41.39,0:18:43.36,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:18:43.36,0:18:44.98,Default,,0,0,0,,WHOO!
+Dialogue: 0,0:18:44.98,0:18:46.39,Default,,0,0,0,,WOW. THAT WAS FUN.
+Dialogue: 0,0:18:46.39,0:18:48.80,Default,,0,0,0,,I SHOULD HAVE BROUGHT\NMY WATER SKIS.
+Dialogue: 0,0:18:50.05,0:18:51.05,Default,,0,0,0,,[SWALLOWS]
+Dialogue: 0,0:18:51.05,0:18:52.53,Default,,0,0,0,,AHH...
+Dialogue: 0,0:18:52.53,0:18:54.88,Default,,0,0,0,,HERE, CLEO.\NHURRY AND GET RID\NOF THESE.
+Dialogue: 0,0:18:54.88,0:18:56.88,Default,,0,0,0,,THEN COME BACK\NFOR MORE.
+Dialogue: 0,0:18:56.88,0:18:58.85,Default,,0,0,0,,[BARKS]
+Dialogue: 0,0:18:58.84,0:19:00.67,Default,,0,0,0,,Emily: OH, NO!
+Dialogue: 0,0:19:00.67,0:19:02.91,Default,,0,0,0,,THERE'S\NNO MORE CUSTOMERS.
+Dialogue: 0,0:19:02.91,0:19:05.26,Default,,0,0,0,,NOW WHAT DO WE DO?
+Dialogue: 0,0:19:05.26,0:19:08.47,Default,,0,0,0,,WELL, WE, UH...
+Dialogue: 0,0:19:08.46,0:19:10.63,Default,,0,0,0,,UM...START EATING!
+Dialogue: 0,0:19:14.39,0:19:16.74,Default,,0,0,0,,WE CAN'T EAT\NALL OF THIS.
+Dialogue: 0,0:19:16.74,0:19:19.19,Default,,0,0,0,,Cleo: [BARKS]
+Dialogue: 0,0:19:19.19,0:19:20.71,Default,,0,0,0,,[CHOMPING]
+Dialogue: 0,0:19:37.50,0:19:40.12,Default,,0,0,0,,[CHOMPING]
+Dialogue: 0,0:19:40.12,0:19:42.19,Default,,0,0,0,,WHAT IS ALL\NTHIS, CLEO?
+Dialogue: 0,0:19:42.19,0:19:43.19,Default,,0,0,0,,[SWALLOWS]
+Dialogue: 0,0:19:43.19,0:19:45.54,Default,,0,0,0,,DON'T ASK,\NT-BONE.\NJUST EAT!
+Dialogue: 0,0:19:45.53,0:19:46.84,Default,,0,0,0,,OH!
+Dialogue: 0,0:19:46.84,0:19:48.60,Default,,0,0,0,,OKAY!
+Dialogue: 0,0:19:56.43,0:19:59.74,Default,,0,0,0,,[CHOMPING]
+Dialogue: 0,0:20:07.91,0:20:09.26,Default,,0,0,0,,[GIGGLING]
+Dialogue: 0,0:20:15.81,0:20:18.78,Default,,0,0,0,,WE'VE GOT\NTO DO SOMETHING.
+Dialogue: 0,0:20:18.77,0:20:21.15,Default,,0,0,0,,LET'S GO SEE\NIF PEDRO\NCAN HELP.
+Dialogue: 0,0:20:21.15,0:20:23.22,Default,,0,0,0,,MMM. NO!
+Dialogue: 0,0:20:23.22,0:20:24.22,Default,,0,0,0,,BUT YOUR\NDAD SAID
+Dialogue: 0,0:20:24.22,0:20:26.91,Default,,0,0,0,,IF WE\NNEEDED ANYTHING\NTO ASK PEDRO.
+Dialogue: 0,0:20:26.91,0:20:28.77,Default,,0,0,0,,I DON'T NEED\NPEDRO'S HELP.
+Dialogue: 0,0:20:28.77,0:20:30.81,Default,,0,0,0,,I CAN TAKE CARE\NOF THINGS BY MYSELF.
+Dialogue: 0,0:20:36.91,0:20:38.57,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:20:43.01,0:20:45.25,Default,,0,0,0,,MAYBE CLIFFORD\NCOULD HELP.
+Dialogue: 0,0:20:45.26,0:20:47.33,Default,,0,0,0,,CLIFFORD!
+Dialogue: 0,0:20:47.32,0:20:49.29,Default,,0,0,0,,Emily: CLIFFORD!
+Dialogue: 0,0:20:49.29,0:20:50.43,Default,,0,0,0,,HMM?
+Dialogue: 0,0:20:55.29,0:20:56.88,Default,,0,0,0,,[BARKS]
+Dialogue: 0,0:21:03.43,0:21:05.09,Default,,0,0,0,,COME ON, BOY.
+Dialogue: 0,0:21:05.08,0:21:07.32,Default,,0,0,0,,HELP US PUSH\NTHIS LEVER DOWN.
+Dialogue: 0,0:21:26.91,0:21:28.57,Default,,0,0,0,,[WHIMPERING]
+Dialogue: 0,0:21:28.57,0:21:31.36,Default,,0,0,0,,NOT EVEN CLIFFORD\NCAN PUSH IT DOWN.
+Dialogue: 0,0:21:31.36,0:21:33.36,Default,,0,0,0,,CHARLEY,\NWE NEED HELP.
+Dialogue: 0,0:21:33.36,0:21:36.98,Default,,0,0,0,,NO, WE DON'T. I TOLD MY DAD\NI'D KEEP AN EYE ON THINGS.
+Dialogue: 0,0:21:38.46,0:21:41.56,Default,,0,0,0,,I CAN TAKE CARE\NOF THIS. SEE?
+Dialogue: 0,0:21:43.22,0:21:45.63,Default,,0,0,0,,ALL I SEE IS A BIG MESS.
+Dialogue: 0,0:21:48.01,0:21:51.22,Default,,0,0,0,,HEY, BIG GUY,\NHOW ABOUT A PUSH?
+Dialogue: 0,0:21:51.22,0:21:52.50,Default,,0,0,0,,SURE, CLEO.
+Dialogue: 0,0:21:55.08,0:21:58.01,Default,,0,0,0,,YIPPEE! WHOO-HOO!
+Dialogue: 0,0:21:59.05,0:22:01.64,Default,,0,0,0,,CAN I TRY?\NLET ME TRY.
+Dialogue: 0,0:22:01.63,0:22:02.94,Default,,0,0,0,,MM-HMM.
+Dialogue: 0,0:22:18.08,0:22:19.84,Default,,0,0,0,,[LAUGHS]
+Dialogue: 0,0:22:22.57,0:22:25.02,Default,,0,0,0,,I--I DON'T KNOW\NWHAT TO DO, EMILY.
+Dialogue: 0,0:22:25.01,0:22:27.80,Default,,0,0,0,,THIS NEVER HAPPENED\NWHEN MY DAD WAS HERE.
+Dialogue: 0,0:22:27.81,0:22:30.84,Default,,0,0,0,,MAYBE THERE'S SOME\NSECRET SPECIAL WAY\NTO TURN IT OFF.
+Dialogue: 0,0:22:30.84,0:22:32.98,Default,,0,0,0,,IF THERE IS,\NI DON'T KNOW IT.
+Dialogue: 0,0:22:32.98,0:22:34.88,Default,,0,0,0,,Charley's dad:\NI KNOW HOW TO TURN IT OFF.
+Dialogue: 0,0:22:34.88,0:22:36.57,Default,,0,0,0,,Charley and Emily:\NUH-OH.
+Dialogue: 0,0:22:36.57,0:22:37.78,Default,,0,0,0,,WE'RE IN TROUBLE.
+Dialogue: 0,0:22:37.77,0:22:39.98,Default,,0,0,0,,YES, YOU ARE.
+Dialogue: 0,0:22:39.98,0:22:44.02,Default,,0,0,0,,THE SECRET IS TO LIFT UP\NA BIT BEFORE PUSHING DOWN.
+Dialogue: 0,0:22:46.12,0:22:47.67,Default,,0,0,0,,OH.
+Dialogue: 0,0:22:47.67,0:22:50.98,Default,,0,0,0,,BUT THE ONLY WAY\NYOU'D HAVE KNOWN THAT\NIS IF I'D TAUGHT YOU.
+Dialogue: 0,0:22:50.98,0:22:54.15,Default,,0,0,0,,I'M SORRY, DAD.\NWE'LL CLEAN IT UP.
+Dialogue: 0,0:22:54.15,0:22:56.19,Default,,0,0,0,,EVERY LAST DROP.
+Dialogue: 0,0:22:56.19,0:22:58.02,Default,,0,0,0,,YES, YOU WILL.
+Dialogue: 0,0:22:58.01,0:23:01.29,Default,,0,0,0,,WHY IN THE WORLD\NDIDN'T YOU GO ASK PEDRO\NFOR HELP, CHARLEY?
+Dialogue: 0,0:23:01.29,0:23:03.88,Default,,0,0,0,,I THOUGHT I COULD\NTAKE CARE OF IT\NBY MYSELF, DAD.
+Dialogue: 0,0:23:03.88,0:23:05.78,Default,,0,0,0,,CHARLEY, YOU'RE\NNOT OLD ENOUGH
+Dialogue: 0,0:23:05.77,0:23:08.22,Default,,0,0,0,,TO TAKE CARE\NOF EVERYTHING\NBY YOURSELF.
+Dialogue: 0,0:23:08.22,0:23:11.98,Default,,0,0,0,,SOMETIMES YOU NEED\NTO ASK AN ADULT\NFOR HELP.
+Dialogue: 0,0:23:11.98,0:23:13.77,Default,,0,0,0,,I KNOW THAT\NNOW, DAD.
+Dialogue: 0,0:23:13.77,0:23:16.32,Default,,0,0,0,,FROM NOW ON,\NI'LL ASK FOR HELP\NWHEN I NEED IT.
+Dialogue: 0,0:23:16.32,0:23:18.35,Default,,0,0,0,,I PROMISE.
+Dialogue: 0,0:23:18.36,0:23:21.98,Default,,0,0,0,,GOOD. THEN YOU'VE\NLEARNED A GOOD LESSON\NTODAY, SON.
+Dialogue: 0,0:23:23.50,0:23:27.29,Default,,0,0,0,,BUT THERE'S ONE\NMORE LESSON I'D\NLIKE YOU TO LEARN.
+Dialogue: 0,0:23:27.29,0:23:28.95,Default,,0,0,0,,WHAT'S THAT, DAD?
+Dialogue: 0,0:23:28.95,0:23:32.05,Default,,0,0,0,,HOW TO CLEAN UP\NA REALLY,\NREALLY BIG MESS.
+Dialogue: 0,0:23:33.91,0:23:36.19,Default,,0,0,0,,Charley and Emily:\NRIGHT.
+Dialogue: 0,0:23:40.60,0:23:46.08,Default,,0,0,0,,AHH. I NEVER WANT TO EAT\NANOTHER ICE CREAM CONE\NIN MY WHOLE LIFE.
+Dialogue: 0,0:23:46.08,0:23:47.60,Default,,0,0,0,,ME, NEITHER.
+Dialogue: 0,0:23:47.60,0:23:50.29,Default,,0,0,0,,OH, ME,\NNEITHER.
+Dialogue: 0,0:23:50.29,0:23:52.64,Default,,0,0,0,,ME, NEITHER.
+Dialogue: 0,0:23:52.63,0:23:54.94,Default,,0,0,0,,[BURPS]
+Dialogue: 0,0:23:54.95,0:23:56.88,Default,,0,0,0,,[HICCUPS]
+Dialogue: 0,0:23:56.88,0:24:00.71,Default,,0,0,0,,REALLY? I WAS\NKIND OF HOPING\NTHEY'D SPILL SOME MORE.
+Dialogue: 0,0:24:03.22,0:24:06.08,Default,,0,0,0,,WELL,\NIT LOOKS LIKE\NYOU TWO DID
+Dialogue: 0,0:24:06.08,0:24:07.60,Default,,0,0,0,,A PRETTY\NGOOD JOB\NOF CLEANING.
+Dialogue: 0,0:24:07.60,0:24:08.67,Default,,0,0,0,,THANKS, DAD.
+Dialogue: 0,0:24:08.67,0:24:10.74,Default,,0,0,0,,BUT YOU\NMISSED A SPOT.
+Dialogue: 0,0:24:10.74,0:24:12.12,Default,,0,0,0,,WE'LL GET IT.
+Dialogue: 0,0:24:14.26,0:24:15.81,Default,,0,0,0,,Emily and Charley:\NTHANKS, CLIFFORD.
+Dialogue: 0,0:24:15.81,0:24:16.98,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:24:16.98,0:24:19.02,Default,,0,0,0,,[BARKS]
+Dialogue: 0,0:24:31.67,0:24:33.91,Default,,0,0,0,,CLIFFORD AND I KNOW\NTHAT'S IT'S IMPORTANT
+Dialogue: 0,0:24:33.91,0:24:35.50,Default,,0,0,0,,TO ALWAYS TELL\NTHE TRUTH.
+Dialogue: 0,0:24:35.50,0:24:39.57,Default,,0,0,0,,THAT'S WHY CLIFFORD'S\NBIG IDEA FOR TODAY\NIS BE TRUTHFUL.
+Dialogue: 0,0:24:39.57,0:24:41.47,Default,,0,0,0,,I LOVE MY NEW BIRDBATH.
+Dialogue: 0,0:24:41.46,0:24:42.53,Default,,0,0,0,,CLEO!
+Dialogue: 0,0:24:42.53,0:24:44.12,Default,,0,0,0,,WHERE ARE YOU?
+Dialogue: 0,0:24:44.12,0:24:45.26,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:24:45.26,0:24:46.33,Default,,0,0,0,,OOF!
+Dialogue: 0,0:24:46.32,0:24:49.35,Default,,0,0,0,,OH, NO.\NI BROKE IT.
+Dialogue: 0,0:24:49.36,0:24:51.71,Default,,0,0,0,,[GASPS]\NWHAT HAPPENED?
+Dialogue: 0,0:24:51.70,0:24:53.74,Default,,0,0,0,,UH, I DON'T KNOW.
+Dialogue: 0,0:24:53.74,0:24:56.74,Default,,0,0,0,,CLIFFORD DID IT.
+Dialogue: 0,0:24:56.74,0:24:59.77,Default,,0,0,0,,CLIFFORD!\NYOU BROKE MY BIRDBATH!
+Dialogue: 0,0:24:59.77,0:25:01.81,Default,,0,0,0,,HUH? NO, I DIDN'T.
+Dialogue: 0,0:25:01.81,0:25:04.71,Default,,0,0,0,,YES, YOU DID.\NT-BONE SAID SO.
+Dialogue: 0,0:25:04.70,0:25:08.25,Default,,0,0,0,,HE DIDN'T BREAK IT,\NCLEO. I DID.
+Dialogue: 0,0:25:08.26,0:25:09.47,Default,,0,0,0,,IT--IT WAS\NAN ACCIDENT.
+Dialogue: 0,0:25:09.46,0:25:10.70,Default,,0,0,0,,I'M REALLY SORRY.
+Dialogue: 0,0:25:10.70,0:25:13.56,Default,,0,0,0,,HOW CAN I TRUST YOU\NIF YOU LIE TO ME, T-BONE?
+Dialogue: 0,0:25:13.57,0:25:14.81,Default,,0,0,0,,YOU MADE ME YELL\NAT CLIFFORD,
+Dialogue: 0,0:25:14.81,0:25:16.81,Default,,0,0,0,,AND HE DIDN'T\NEVEN DO ANYTHING.
+Dialogue: 0,0:25:16.81,0:25:17.95,Default,,0,0,0,,I'M SORRY.
+Dialogue: 0,0:25:17.95,0:25:20.43,Default,,0,0,0,,FROM NOW ON,\NI'M GOING TO\NTELL THE TRUTH
+Dialogue: 0,0:25:20.43,0:25:21.78,Default,,0,0,0,,RIGHT FROM\NTHE START.
+Dialogue: 0,0:25:21.77,0:25:24.25,Default,,0,0,0,,SOMETIMES\NIT'S REALLY HARD,
+Dialogue: 0,0:25:24.26,0:25:27.26,Default,,0,0,0,,BUT TELLING\NTHE TRUTH IS ALWAYS\NTHE RIGHT THING TO DO.
+Dialogue: 0,0:25:27.26,0:25:30.92,Default,,0,0,0,,THAT'S WHY CLIFFORD'S\NBIG IDEA FOR TODAY\NIS BE TRUTHFUL.
